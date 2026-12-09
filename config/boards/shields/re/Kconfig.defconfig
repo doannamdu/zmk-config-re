@@ -1,0 +1,15 @@
+if SHIELD_RE_LEFT
+
+    config ZMK_KEYBOARD_NAME
+        default "re"
+
+    config ZMK_SPLIT_BLE_ROLE_CENTRAL
+        default y
+endif
+
+if SHIELD_RE_LEFT || SHIELD_RE_RIGHT
+
+    config ZMK_SPLIT
+        default y
+
+endif
